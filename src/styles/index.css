@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+:root {
+  --surface-page: #fffbf6;
+  --surface-subtle: #f6ebdd;
+  --surface-card: #ffffff;
+  --surface-footer: #2b1a12;
+  --brand-primary: #6b3e26;
+  --brand-on-primary: #fff8f0;
+  --text-heading: #2b1a12;
+  --text-body: #5c4a40;
+  --text-muted: #9a887c;
+  --text-inverse: #fff8f0;
+  --border-default: #efe3d3;
+  --shadow-card: 0px 12px 32px 0px rgba(43, 26, 18, 0.07);
+  --shadow-float: 0px 20px 48px 0px rgba(43, 26, 18, 0.18);
+}
+
+@layer base {
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+    background-color: var(--surface-page);
+    color: var(--text-body);
+    font-family: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    font-variation-settings: "opsz" 14;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: clip;
+  }
+}
+
+.font-display {
+  font-family: "Fraunces", Georgia, serif;
+  font-variation-settings: "SOFT" 0, "WONK" 1;
+}
+
+.font-sans-body {
+  font-family: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-variation-settings: "opsz" 14;
+}
+
+.hero-gradient {
+  background: linear-gradient(180deg, #fff7ee 0%, #f9e6d2 50%, #efcfae 100%);
+}
+
+.banner-overlay-gradient {
+  background: linear-gradient(
+    180deg,
+    rgba(43, 26, 18, 0.05) 0%,
+    rgba(43, 26, 18, 0.35) 50%,
+    rgba(43, 26, 18, 0.88) 100%
+  );
+}
+
+.newsletter-gradient {
+  background: linear-gradient(138.1deg, rgb(90, 50, 32) 0%, rgb(160, 97, 58) 100%);
+}
+
+@media (min-width: 1024px) {
+  .newsletter-gradient {
+    background: linear-gradient(165.96deg, rgb(90, 50, 32) 0%, rgb(160, 97, 58) 100%);
+  }
+}
